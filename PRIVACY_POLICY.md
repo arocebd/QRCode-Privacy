@@ -105,8 +105,8 @@ This app is available globally. If you use our app from outside your country of 
 
 If you have any questions or concerns about this Privacy Policy, please contact us:
 
-**Email:** [Your support email]
-**Developer:** [Your name/company]
+**Email:** arocebd@gmail.com  
+**Developer:** arocebd
 
 ## Your Consent
 
@@ -124,3 +124,4 @@ This privacy policy complies with:
 
 **Summary:**
 QRcode-Scanner is a privacy-focused app that processes all scanning locally on your device. We do not collect, store, or transmit your personal data or scan history. Camera access is used only for scanning, and advertisements are provided by Google AdMob which may collect anonymized data for ad purposes.
+
